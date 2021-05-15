@@ -1,0 +1,3 @@
+GstShark is an open-source project from RidgeRun that provides benchmarks and profiling tools for GStreamer 1.7.1 (and above). It includes tracers for generating debug information plus some tools to analyze the debug information. GstShark provides easy to use and useful tracers, paired with analysis tools to enable straightforward optimizations. 
+You can install this tool from [here](https://developer.ridgerun.com/wiki/index.php?title=GstShark_-_Getting_Started) .
+In [this page](https://developer.ridgerun.com/wiki/index.php?title=GstShark_-_Generating_trace_files) you can learn how to use this tool.
