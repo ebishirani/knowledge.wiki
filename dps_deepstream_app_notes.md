@@ -1,0 +1,1 @@
+To start using deepstream and optimize deepstream based applications, there are some important notes in this [webpage](https://docs.nvidia.com/metropolis/deepstream/5.0/dev-guide/index.html#page/DeepStream_Development_Guide/deepstream_ref_app_deepstream_app.html).
